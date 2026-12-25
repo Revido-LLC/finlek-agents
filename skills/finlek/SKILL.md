@@ -23,6 +23,8 @@ Do not use it for prices outside Albania, for medical or financial advice, or to
 - https://finlek.com/rates.md - every price as text, one file per category at `/rates/{category}.md`
   with category mortgage, deposit, dental, telecom or insurance
 - Any page as text: add `.md` to its address, for example https://finlek.com/en/compare/dental.md
+- A comparison for the person's own numbers: put them in the address, for example
+  https://finlek.com/en/compare/deposits.md?amount=10000&currency=EUR&months=24
 - https://finlek.com/methodology - how prices are collected and checked
 - https://finlek.com/llms.txt - index of everything
 
@@ -30,8 +32,10 @@ Albanian is the main language at `/`; en, it, de, fr and nl have a prefix (`/en/
 
 ## Act in a browser
 
-Pages register WebMCP tools: `search_offers`, `get_offer`, `search_providers`, `calculate_loan_payment`,
-`calculate_net_salary`, `convert_currency`, `create_mortgage_link` and `send_contact_message`. Use them when the browser offers them; otherwise link the page.
+Pages register WebMCP tools: `search_offers`, `get_offer`, `search_providers`, `update_comparison`,
+`calculate_loan_payment`, `calculate_net_salary`, `convert_currency`, `create_mortgage_link` and
+`send_contact_message`. `update_comparison` changes the comparison the person is looking at, for example the amount or
+the city. Use these tools when the browser offers them; otherwise link the page.
 
 ## Rules
 

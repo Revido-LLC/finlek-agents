@@ -8,8 +8,9 @@ description: Help someone who lives abroad plan dental treatment in Albania with
 ## Steps
 
 1. Ask which treatment, how many teeth or jaws, and which city if it matters. Do not ask for medical details.
-2. Get prices: tool `list_dental_prices` or `search_offers` at https://finlek.com/mcp, or read
-   https://finlek.com/rates/dental.md.
+2. Get prices: tool `list_dental_prices` at https://finlek.com/mcp. If you can open web pages, this address answers for
+   the person's own treatment, number and country (`from` is GB, DE, IT, FR or NL):
+   https://finlek.com/en/compare/dental.md?treatment=implant&quantity=2&city=any&from=GB
 3. Show two to four clinics with price, currency, city, what is included and the date checked. Keep lek and euro apart.
 4. Point out what the list does not say: whether an implant price includes the abutment and the crown, and extra
    costs such as scans or bone grafts.

@@ -8,8 +8,10 @@ description: Compare home loans in Albania by what is really paid, using bank ra
 ## Steps
 
 1. Ask for the amount, the currency (ALL or EUR), the number of years, and whether the salary is paid into the bank.
-2. Get offers: tool `search_offers` with category `mortgage` at https://finlek.com/mcp, or read
-   https://finlek.com/rates/mortgage.md.
+2. Get offers. If you can open web pages, read this address with the person's own values (`salary=1` when the salary is
+   paid into the bank). It lists the banks by everything paid until the end:
+   https://finlek.com/en/compare/mortgages.md?amount=5000000&currency=ALL&years=20
+   Otherwise use tool `search_offers` with category `mortgage` at https://finlek.com/mcp.
 3. Compare the total paid, not the first rate. Most offers have a low fixed rate for one to five years and then an
    index plus a margin, often with a minimum rate.
 4. Compute payments with `calculate_loan_payment`. Say that the later rate is an example at today's index.

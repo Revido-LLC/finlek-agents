@@ -28,6 +28,11 @@ npx skills add Revido-LLC/finlek-agents
 | [finlek](skills/finlek/SKILL.md) | What something costs in Albania, which offer is cheapest, and where the price comes from |
 | [finlek-dental-abroad](skills/finlek-dental-abroad/SKILL.md) | Planning dental treatment in Albania from abroad |
 | [finlek-home-loan](skills/finlek-home-loan/SKILL.md) | Comparing home loans by what is really paid |
+| [finlek-savings](skills/finlek-savings/SKILL.md) | What a term deposit earns at each bank |
+| [finlek-internet-mobile](skills/finlek-internet-mobile/SKILL.md) | Mobile plans and home internet |
+| [finlek-insurance](skills/finlek-insurance/SKILL.md) | Car, motorbike, van and travel insurance prices |
+| [finlek-moving-to-albania](skills/finlek-moving-to-albania/SKILL.md) | Everyday money questions when moving to Albania |
+| [finlek-developer](skills/finlek-developer/SKILL.md) | Building with the API, the npm package or the MCP server |
 
 ## Use the terminal or JavaScript
 
