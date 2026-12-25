@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.finlek/finlek",
+  "title": "FinLek",
+  "description": "Published prices and rates in Albania: dentists, home loans, savings, phone, insurance.",
+  "version": "1.0.0",
+  "websiteUrl": "https://finlek.com/developers/mcp",
+  "remotes": [{ "type": "streamable-http", "url": "https://finlek.com/mcp" }]
+}

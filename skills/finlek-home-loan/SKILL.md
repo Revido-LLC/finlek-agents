@@ -1,0 +1,23 @@
+---
+name: finlek-home-loan
+description: Compare home loans in Albania by what is really paid, using bank rates published on FinLek. Use when someone asks about mortgages, home loan rates, monthly payments or the total cost of a loan in Albania, in lek or euro.
+---
+
+# Home loans in Albania
+
+## Steps
+
+1. Ask for the amount, the currency (ALL or EUR), the number of years, and whether the salary is paid into the bank.
+2. Get offers: tool `search_offers` with category `mortgage` at https://finlek.com/mcp, or read
+   https://finlek.com/rates/mortgage.md.
+3. Compare the total paid, not the first rate. Most offers have a low fixed rate for one to five years and then an
+   index plus a margin, often with a minimum rate.
+4. Compute payments with `calculate_loan_payment`. Say that the later rate is an example at today's index.
+5. Link the comparison with the person's own numbers:
+   https://finlek.com/en/compare/mortgages?amount=5000000&currency=ALL&years=20
+
+## Rules
+
+- General information, not financial advice. The bank decides the final rate after reading the application.
+- Name the bank, the rate, how long it is fixed, what follows and the date checked.
+- FinLek shows only banks that publish their rates. Say that other banks exist.
