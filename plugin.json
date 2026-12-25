@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "finlek",
+  "displayName": "FinLek",
+  "version": "1.0.0",
+  "description": "Look up and compare published prices in Albania: dentists, home loans, savings, phone and internet, insurance.",
+  "author": { "name": "Revido LLC", "email": "info@finlek.com", "url": "https://finlek.com" },
+  "homepage": "https://finlek.com/developers",
+  "repository": "https://github.com/Revido-LLC/finlek-agents",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://finlek.com/en/privacy",
+  "termsOfServiceUrl": "https://finlek.com/en/terms",
+  "keywords": ["albania", "prices", "dental", "mortgage", "savings", "insurance", "telecom"]
+}

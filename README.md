@@ -16,6 +16,9 @@ Other apps: [finlek.com/developers/mcp](https://finlek.com/developers/mcp).
 
 ## Install the skills
 
+This repository is also an [Agent Plugin](https://agent-plugins.org): `plugin.json` bundles the skills and the MCP server.
+To install only the skills:
+
 ```bash
 npx skills add Revido-LLC/finlek-agents
 ```
@@ -25,6 +28,16 @@ npx skills add Revido-LLC/finlek-agents
 | [finlek](skills/finlek/SKILL.md) | What something costs in Albania, which offer is cheapest, and where the price comes from |
 | [finlek-dental-abroad](skills/finlek-dental-abroad/SKILL.md) | Planning dental treatment in Albania from abroad |
 | [finlek-home-loan](skills/finlek-home-loan/SKILL.md) | Comparing home loans by what is really paid |
+
+## Use the terminal or JavaScript
+
+```bash
+npx finlek dental implant --city tirane
+npx finlek offers mortgage --currency EUR
+```
+
+The npm package [finlek](https://www.npmjs.com/package/finlek) is also a small JavaScript client. Its code and
+documentation are in [cli](cli).
 
 ## Use the API
 
@@ -41,4 +54,4 @@ Documentation: [finlek.com/developers](https://finlek.com/developers). Descripti
 - Results are ordered by price only. Nobody can pay for a place. [How prices are checked](https://finlek.com/methodology).
 - Rules for assistants are in [AGENTS.md](AGENTS.md).
 
-FinLek is run by Revido LLC. Questions: [info@finlek.com](mailto:info@finlek.com).
+FinLek is run by Revido LLC. The code here has the MIT licence. Questions: [info@finlek.com](mailto:info@finlek.com).
