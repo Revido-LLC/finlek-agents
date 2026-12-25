@@ -43,6 +43,7 @@ insurance. Every price has a company, a source and the date it was checked. Oper
 ## This repository
 
 - `skills/<name>/SKILL.md`: the FinLek skills. finlek.com serves the same files; when they differ, finlek.com is right.
-- `plugin.json` and `mcp.json`: the skills and the MCP server as one Agent Plugin. `server.json`: the MCP Registry entry.
+- `plugin.json` and `mcp.json`: the skills and the MCP server as one Agent Plugin. The `com.openai` part of
+  `plugin.json` is the listing and review text for the ChatGPT directory; claims in it must stay true. `server.json`: the MCP Registry entry.
 - `cli/`: the npm package `@revido/finlek`, without dependencies. Test it with `cd cli && npm test`. Examples in tests use a
   clinic that does not exist, never a real price.
