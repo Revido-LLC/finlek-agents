@@ -1,4 +1,4 @@
-# finlek
+# @revido/finlek
 
 Published prices in Albania from the terminal or JavaScript: dentists, home loans, savings, phone and internet, and
 insurance. Every price has its company, its source and the date it was checked. This is the official client of
@@ -7,23 +7,23 @@ insurance. Every price has its company, its source and the date it was checked. 
 ## In the terminal
 
 ```bash
-npx finlek dental implant --city tirane
-npx finlek offers deposit --currency ALL --sort rate_desc --limit 5
-npx finlek ask "5 million lek home loan over 20 years"
-npx finlek rates
+npx @revido/finlek dental implant --city tirane
+npx @revido/finlek offers deposit --currency ALL --sort rate_desc --limit 5
+npx @revido/finlek ask "5 million lek home loan over 20 years"
+npx @revido/finlek rates
 ```
 
-Add `--json` for the answer of the API as it is, and `--lang` for sq, it, de, fr or nl. `npx finlek --help` lists
+Add `--json` for the answer of the API as it is, and `--lang` for sq, it, de, fr or nl. `npx @revido/finlek --help` lists
 everything. Exit codes: 0 fine, 1 the request failed or was refused, 2 wrong use.
 
 ## In JavaScript
 
 ```bash
-npm install finlek
+npm install @revido/finlek
 ```
 
 ```js
-import { createClient } from 'finlek'
+import { createClient } from '@revido/finlek'
 
 const finlek = createClient({ lang: 'en' })
 const { data } = await finlek.dentalPrices({ treatment: 'implant', city: 'tirane' })

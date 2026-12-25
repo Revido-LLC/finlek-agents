@@ -1,5 +1,5 @@
 {
-  "name": "finlek",
+  "name": "@revido/finlek",
   "version": "1.0.0",
   "description": "Look up published prices in Albania from the terminal or JavaScript: dentists, home loans, savings, phone and internet, insurance. Official FinLek client.",
   "keywords": ["finlek", "albania", "prices", "dental", "mortgage", "savings", "insurance", "telecom", "api-client", "cli"],

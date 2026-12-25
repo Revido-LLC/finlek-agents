@@ -32,11 +32,11 @@ npx skills add Revido-LLC/finlek-agents
 ## Use the terminal or JavaScript
 
 ```bash
-npx finlek dental implant --city tirane
-npx finlek offers mortgage --currency EUR
+npx @revido/finlek dental implant --city tirane
+npx @revido/finlek offers mortgage --currency EUR
 ```
 
-The npm package [finlek](https://www.npmjs.com/package/finlek) is also a small JavaScript client. Its code and
+The npm package [@revido/finlek](https://www.npmjs.com/package/@revido/finlek) is also a small JavaScript client. Its code and
 documentation are in [cli](cli).
 
 ## Use the API

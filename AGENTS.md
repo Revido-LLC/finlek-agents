@@ -21,7 +21,7 @@ insurance. Every price has a company, a source and the date it was checked. Oper
 2. JSON API: https://finlek.com/api/v1, described in https://finlek.com/openapi.json. No key.
    Example: `curl "https://finlek.com/api/v1/offers?category=dental&city=tirane&limit=5"`
 3. Plain question: `curl "https://finlek.com/ask?query=2+implants+Tirana"`
-4. Terminal: `npx finlek dental implant --city tirane --json`. `npx finlek --help` lists the rest.
+4. Terminal: `npx @revido/finlek dental implant --city tirane --json`. `npx @revido/finlek --help` lists the rest.
 5. Text: https://finlek.com/rates.md, or any page with `.md` added to its address.
 6. In a browser: the WebMCP tools the page registers.
 
@@ -44,5 +44,5 @@ insurance. Every price has a company, a source and the date it was checked. Oper
 
 - `skills/<name>/SKILL.md`: the FinLek skills. finlek.com serves the same files; when they differ, finlek.com is right.
 - `plugin.json` and `mcp.json`: the skills and the MCP server as one Agent Plugin. `server.json`: the MCP Registry entry.
-- `cli/`: the npm package `finlek`, without dependencies. Test it with `cd cli && npm test`. Examples in tests use a
+- `cli/`: the npm package `@revido/finlek`, without dependencies. Test it with `cd cli && npm test`. Examples in tests use a
   clinic that does not exist, never a real price.
