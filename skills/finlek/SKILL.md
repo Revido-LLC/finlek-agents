@@ -33,7 +33,7 @@ Albanian is the main language at `/`; en, it, de, fr and nl have a prefix (`/en/
 ## Act in a browser
 
 Pages register WebMCP tools: `search_offers`, `get_offer`, `search_providers`, `update_comparison`,
-`calculate_loan_payment`, `calculate_net_salary`, `convert_currency`, `create_mortgage_link` and
+`calculate_loan_payment`, `calculate_net_salary`, `create_mortgage_link` and
 `send_contact_message`. `update_comparison` changes the comparison the person is looking at, for example the amount or
 the city. Use these tools when the browser offers them; otherwise link the page.
 

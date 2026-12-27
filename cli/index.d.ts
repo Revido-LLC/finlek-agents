@@ -76,11 +76,6 @@ export interface Client {
   providers(query?: Paging & { category?: Category; city?: string; q?: string }): Promise<Page<Company>>
   provider(slug: string, query?: { lang?: Lang }): Promise<Company & { offers: Offer[] }>
   dentalPrices(query?: Paging & { treatment?: Treatment; city?: string; provider?: string }): Promise<Page<DentalPrice>>
-  exchangeRates(): Promise<{
-    base: 'ALL'
-    updated_at: string
-    rates: { currency: string; units_per_lek: number; lek_per_unit: number }[]
-  }>
   /** A question in plain words. Answers with schema.org objects. */
   ask(question: string, query?: { lang?: Lang }): Promise<Record<string, unknown>>
 }

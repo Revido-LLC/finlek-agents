@@ -10,7 +10,6 @@ insurance. Every price has its company, its source and the date it was checked. 
 npx @revido/finlek dental implant --city tirane
 npx @revido/finlek offers deposit --currency ALL --sort rate_desc --limit 5
 npx @revido/finlek ask "5 million lek home loan over 20 years"
-npx @revido/finlek rates
 ```
 
 Add `--json` for the answer of the API as it is, and `--lang` for sq, it, de, fr or nl. `npx @revido/finlek --help` lists
@@ -30,7 +29,7 @@ const { data } = await finlek.dentalPrices({ treatment: 'implant', city: 'tirane
 for (const { clinic, price, checked_at } of data) console.log(clinic.name, price.amount, price.currency, checked_at)
 ```
 
-Methods: `categories`, `offers`, `offer`, `providers`, `provider`, `dentalPrices`, `exchangeRates` and `ask`. Lists give
+Methods: `categories`, `offers`, `offer`, `providers`, `provider`, `dentalPrices` and `ask`. Lists give
 `next_cursor`; pass it back as `cursor` for the next page. A refused request throws `FinLekError` with `status`, `code`
 and `hint`. Types are included. Node 20 or newer.
 

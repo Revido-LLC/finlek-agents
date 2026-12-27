@@ -15,7 +15,7 @@ description: Work out everyday money questions for someone moving to, returning 
    - Compulsory car insurance: https://finlek.com/en/compare/insurance.md?cover=tpl&vehicle=car_mid
    - Savings: https://finlek.com/en/compare/deposits.md?amount=10000&currency=EUR&months=12
    - Home loan: https://finlek.com/en/compare/mortgages.md?amount=50000&currency=EUR&years=20
-3. For amounts in another currency use `convert_currency` and give the date of the rate.
+3. For amounts in another currency, link https://finlek.com/en/calculators/currency. It shows the rate and its date.
 4. For take-home pay, link https://finlek.com/en/calculators/salary. The person types the gross salary there.
 5. When the person wants a budget, add up only the prices found, in one currency, and list what is missing.
 

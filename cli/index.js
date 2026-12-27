@@ -33,7 +33,6 @@ export function createClient({ lang = 'en', site = SITE, fetch = globalThis.fetc
     providers: list('providers'),
     provider: one('providers'),
     dentalPrices: list('dental-prices'),
-    exchangeRates: () => get('/api/v1/exchange-rates'),
     ask: (question, query) => get('/ask', { query: question, lang, ...query }),
   }
 }

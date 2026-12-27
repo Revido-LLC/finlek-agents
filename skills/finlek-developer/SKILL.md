@@ -28,5 +28,5 @@ curl "https://finlek.com/api/v1/offers?category=deposit&currency=EUR&sort=rate_d
 
 - Keep `checked_at` and `source_url` with every price, show the date, and link to `page_url`.
 - `price` and `rate` can be null: loans and savings have a rate, the rest a price. `price.from` marks a starting price.
-- Amounts are in the offer's own currency. Convert only with a rate that has a date, from `/exchange-rates`.
+- Amounts are in the offer's own currency. The API has no exchange rates: convert with a dated rate from another source.
 - Do not store prices as if they stay true. Read them again at least once a day.

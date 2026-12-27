@@ -79,8 +79,8 @@ test('exit codes tell wrong use (2) from a refused or failed request (1)', async
   assert.equal((await cli(['toString'], none)).code, 2)
   assert.equal((await cli(['offer'], none)).code, 2)
   assert.equal((await cli(['offers', '--nope'], none)).code, 2)
-  assert.equal((await cli(['rates'], api({ detail: 'Too many requests.' }, 429).fetch)).code, 1)
-  const down = await cli(['rates'], async () => { throw new TypeError('fetch failed') })
+  assert.equal((await cli(['categories'], api({ detail: 'Too many requests.' }, 429).fetch)).code, 1)
+  const down = await cli(['categories'], async () => { throw new TypeError('fetch failed') })
   assert.deepEqual([down.code, down.err], [1, 'Could not reach FinLek: fetch failed'])
 })
 

@@ -12,7 +12,6 @@ const HELP = `finlek: published prices in Albania, each with its check date
   finlek companies [category]    banks, clinics, operators and insurers
   finlek company <slug>          one company with its offers
   finlek ask "<question>"        for example "2 implants in Tirana"
-  finlek rates                   lek against EUR, USD, GBP and CHF
   finlek categories              what can be compared
 
 Options
@@ -140,11 +139,6 @@ const COMMANDS = {
           ]),
         ),
       ),
-  },
-  rates: {
-    call: (api) => api.exchangeRates(),
-    show: ({ rates, updated_at }) =>
-      `${table(['Currency', 'Lek'], rates.map((r) => [`1 ${r.currency}`, r.lek_per_unit]))}\n\nMarket rate, not a bank rate. Updated ${day(updated_at)}.`,
   },
   ask: {
     needs: 'a question',
