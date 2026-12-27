@@ -25,14 +25,13 @@
       "interface": {
         "displayName": "FinLek",
         "shortDescription": "Compare prices in Albania",
-        "longDescription": "FinLek shows prices that companies in Albania publish: dental treatments, home loans, term deposits, phone and internet plans, and insurance. Every price comes with its company, its source and the date it was checked. You can also work out the monthly payment of a loan, convert lek to euros, dollars, pounds or francs, and get a link to a home loan comparison with your own numbers.\n\nIt is for people who live in Albania, and for people abroad who plan dental treatment or a home there.\n\nResults are ordered by price only. This is price information, not financial or medical advice: a bank or clinic sets the final price. FinLek covers companies that publish their prices, so it does not list every company, and it does not rate quality. It cannot apply for a loan, book an appointment or buy anything.",
+        "longDescription": "FinLek shows prices that companies in Albania publish: dental treatments, home loans, term deposits, phone and internet plans, and insurance. Every price comes with its company, its source and the date it was checked. You can also work out the monthly payment of a loan and get a link to a home loan comparison with your own numbers.\n\nIt is for people who live in Albania, and for people abroad who plan dental treatment or a home there.\n\nResults are ordered by price only. This is price information, not financial or medical advice: a bank or clinic sets the final price. FinLek covers companies that publish their prices, so it does not list every company, and it does not rate quality. It cannot apply for a loan, book an appointment or buy anything.",
         "developerName": "Revido LLC",
         "category": "Finance",
         "capabilities": [
           "Search prices",
           "Compare offers",
-          "Calculate loan payments",
-          "Convert currency"
+          "Calculate loan payments"
         ],
         "websiteURL": "https://finlek.com",
         "supportURL": "https://finlek.com/en/contact",
@@ -102,7 +101,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "First version: search published prices in Albania, look up one offer or company, compare dental treatments, calculate a loan payment, convert currency and make a home loan comparison link.",
+        "release_notes": "First version: search published prices in Albania, look up one offer or company, compare dental treatments, calculate a loan payment and make a home loan comparison link.",
         "translations": {
           "sq-AL": {
             "subtitle": "Krahasoni çmimet në Shqipëri",
@@ -110,7 +109,7 @@
           },
           "it-IT": {
             "subtitle": "Confronta i prezzi in Albania",
-            "description": "FinLek mostra i prezzi pubblicati dalle aziende in Albania: cure dentali, mutui, depositi, telefonia e internet, assicurazioni. Ogni prezzo riporta l'azienda, la fonte e la data del controllo. Puoi anche calcolare la rata di un prestito e convertire lek in euro, dollari, sterline o franchi.\n\nI risultati sono ordinati solo per prezzo. Sono informazioni sui prezzi, non consigli finanziari o medici. FinLek non valuta la qualità delle aziende."
+            "description": "FinLek mostra i prezzi pubblicati dalle aziende in Albania: cure dentali, mutui, depositi, telefonia e internet, assicurazioni. Ogni prezzo riporta l'azienda, la fonte e la data del controllo. Puoi anche calcolare la rata di un prestito.\n\nI risultati sono ordinati solo per prezzo. Sono informazioni sui prezzi, non consigli finanziari o medici. FinLek non valuta la qualità delle aziende."
           },
           "de-DE": {
             "subtitle": "Preise in Albanien vergleichen",
@@ -118,7 +117,7 @@
           },
           "fr-FR": {
             "subtitle": "Comparez les prix en Albanie",
-            "description": "FinLek affiche les prix publiés par les entreprises en Albanie : soins dentaires, prêts immobiliers, dépôts, téléphonie et internet, assurances. Chaque prix indique l'entreprise, la source et la date de vérification. Vous pouvez aussi calculer la mensualité d'un prêt et convertir des leks en euros, dollars, livres ou francs.\n\nLes résultats sont classés uniquement par prix. Il s'agit d'informations sur les prix, pas de conseils financiers ou médicaux. FinLek n'évalue pas la qualité des entreprises."
+            "description": "FinLek affiche les prix publiés par les entreprises en Albanie : soins dentaires, prêts immobiliers, dépôts, téléphonie et internet, assurances. Chaque prix indique l'entreprise, la source et la date de vérification. Vous pouvez aussi calculer la mensualité d'un prêt.\n\nLes résultats sont classés uniquement par prix. Il s'agit d'informations sur les prix, pas de conseils financiers ou médicaux. FinLek n'évalue pas la qualité des entreprises."
           },
           "nl-NL": {
             "subtitle": "Vergelijk prijzen in Albanië",

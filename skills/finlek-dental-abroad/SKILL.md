@@ -11,7 +11,13 @@ description: Help someone who lives abroad plan dental treatment in Albania with
 2. Get prices: tool `list_dental_prices` at https://finlek.com/mcp. If you can open web pages, this address answers for
    the person's own treatment, number and country (`from` is GB, DE, IT, FR or NL):
    https://finlek.com/en/compare/dental.md?treatment=implant&quantity=2&city=any&from=GB
+   All-on-4, All-on-6, dentures and braces take `quantity=1` for one jaw and `quantity=2` for both. A material, brand
+   or kind is `kind=zirconia`, `metal_ceramic`, `emax`, `straumann`, `partial` and so on; without it the page asks
+   about the most usual one.
 3. Show two to four clinics with price, currency, city, what is included and the date checked. Keep lek and euro apart.
+   Compare only prices with the same `unit` and `material`. When `unit` is null the clinic does not say whether the
+   price is for one jaw or both: show it apart. `price.from` marks a starting price, never the final bill.
+   `audience` tells a price for residents from one for visitors.
 4. Point out what the list does not say: whether an implant price includes the abutment and the crown, and extra
    costs such as scans or bone grafts.
 5. For questions to ask a clinic and how to plan visits, use

@@ -1,6 +1,6 @@
 ---
 name: finlek-developer
-description: Build with FinLek's open price data for Albania through its JSON API, npm package, command line or MCP server. Use when writing code, a script, a spreadsheet import or an agent that needs Albanian bank rates, dental prices, telecom plans, insurance premiums or lek exchange rates.
+description: Build with FinLek's open price data for Albania through its JSON API, npm package, command line or MCP server. Use when writing code, a script, a spreadsheet import or an agent that needs Albanian bank rates, dental prices, telecom plans or insurance premiums.
 ---
 
 # Build with FinLek data
@@ -28,5 +28,5 @@ curl "https://finlek.com/api/v1/offers?category=deposit&currency=EUR&sort=rate_d
 
 - Keep `checked_at` and `source_url` with every price, show the date, and link to `page_url`.
 - `price` and `rate` can be null: loans and savings have a rate, the rest a price. `price.from` marks a starting price.
-- Amounts are in the offer's own currency. The API has no exchange rates: convert with a dated rate from another source.
+- Amounts are in the offer's own currency. FinLek gives out no exchange rates; convert only with a rate that has a date, from a source of your own.
 - Do not store prices as if they stay true. Read them again at least once a day.

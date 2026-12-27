@@ -22,7 +22,8 @@ insurance. Every price has a company, a source and the date it was checked. Oper
    Example: `curl "https://finlek.com/api/v1/offers?category=dental&city=tirane&limit=5"`
 3. Plain question: `curl "https://finlek.com/ask?query=2+implants+Tirana"`
 4. Terminal: `npx @revido/finlek dental implant --city tirane --json`. `npx @revido/finlek --help` lists the rest.
-5. Text: https://finlek.com/rates.md, or any page with `.md` added to its address.
+5. Text: https://finlek.com/rates.md, or any page with `.md` added to its address. https://finlek.com/en/answers.md lists
+   common questions, each answered on its own page.
 6. In a browser: the WebMCP tools the page registers.
 
 ## Rules

@@ -12,10 +12,12 @@ description: Work out everyday money questions for someone moving to, returning 
 2. Get each price from FinLek, with tool `search_offers` at https://finlek.com/mcp or the text pages:
    - Home internet: https://finlek.com/en/compare/telecom.md?use=home&need=300&city=tirane
    - Phone plan: https://finlek.com/en/compare/telecom.md?use=mobile&need=20
-   - Compulsory car insurance: https://finlek.com/en/compare/insurance.md?cover=tpl&vehicle=car_mid
+   - Compulsory car insurance: https://finlek.com/en/compare/insurance.md?cover=tpl&vehicle=car&engine=1600&year=2013
+     with the engine in cm³ and the year of the person's car
+   - Insurance for a car with foreign plates: https://finlek.com/en/compare/insurance.md?cover=border&vehicle=car&days=30
    - Savings: https://finlek.com/en/compare/deposits.md?amount=10000&currency=EUR&months=12
    - Home loan: https://finlek.com/en/compare/mortgages.md?amount=50000&currency=EUR&years=20
-3. For amounts in another currency, link https://finlek.com/en/calculators/currency. It shows the rate and its date.
+3. For amounts in another currency send people to https://finlek.com/en/calculators/currency, which shows the rate of the day and its date.
 4. For take-home pay, link https://finlek.com/en/calculators/salary. The person types the gross salary there.
 5. When the person wants a budget, add up only the prices found, in one currency, and list what is missing.
 

@@ -20,11 +20,15 @@ Do not use it for prices outside Albania, for medical or financial advice, or to
 
 - https://finlek.com/mcp - MCP server, no sign-in; start with `search_offers`
 - https://finlek.com/openapi.json - public JSON API, no key
+- What a price was before: tool `get_price_history`, or `/api/v1/offers/{slug}/history` and `/api/v1/changes`. Say
+  "FinLek saw the new price on" with the date. There is no history of exchange rates.
 - https://finlek.com/rates.md - every price as text, one file per category at `/rates/{category}.md`
   with category mortgage, deposit, dental, telecom or insurance
 - Any page as text: add `.md` to its address, for example https://finlek.com/en/compare/dental.md
 - A comparison for the person's own numbers: put them in the address, for example
   https://finlek.com/en/compare/deposits.md?amount=10000&currency=EUR&months=24
+- Common questions with an answer each, for example what a home loan of 5,000,000 lek costs a month:
+  https://finlek.com/en/answers.md
 - https://finlek.com/methodology - how prices are collected and checked
 - https://finlek.com/llms.txt - index of everything
 
