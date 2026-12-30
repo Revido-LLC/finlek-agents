@@ -17,6 +17,8 @@ description: Compare home loans in Albania by what is really paid, using bank ra
 4. Compute payments with `calculate_loan_payment`. Say that the later rate is an example at today's index.
 5. Link the comparison with the person's own numbers:
    https://finlek.com/en/compare/mortgages?amount=5000000&currency=ALL&years=20
+6. For state help (soft loans, rent subsidy), what a bank asks for or how to apply, use `search_articles` with category
+   `mortgage`, then `get_article`. Say the date of the article and link the official page it names.
 
 ## Rules
 

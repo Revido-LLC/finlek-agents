@@ -18,7 +18,8 @@ description: Work out everyday money questions for someone moving to, returning 
    - Savings: https://finlek.com/en/compare/deposits.md?amount=10000&currency=EUR&months=12
    - Home loan: https://finlek.com/en/compare/mortgages.md?amount=50000&currency=EUR&years=20
 3. For amounts in another currency send people to https://finlek.com/en/calculators/currency, which shows the rate of the day and its date.
-4. For take-home pay, link https://finlek.com/en/calculators/salary. The person types the gross salary there.
+4. For take-home pay use tool `calculate_net_salary` with the gross monthly salary in lek, or link
+   https://finlek.com/en/calculators/salary.
 5. When the person wants a budget, add up only the prices found, in one currency, and list what is missing.
 
 ## Rules

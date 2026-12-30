@@ -29,6 +29,9 @@ Do not use it for prices outside Albania, for medical or financial advice, or to
   https://finlek.com/en/compare/deposits.md?amount=10000&currency=EUR&months=24
 - Common questions with an answer each, for example what a home loan of 5,000,000 lek costs a month:
   https://finlek.com/en/answers.md
+- Guides, news and common questions: tools `search_articles` and `get_article`, or
+  https://finlek.com/feeds/articles-en.json (also -sq, -it, -de, -fr, -nl). Say the date of an article. A price in it is
+  as old as the article, so look prices up.
 - https://finlek.com/methodology - how prices are collected and checked
 - https://finlek.com/llms.txt - index of everything
 
